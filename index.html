@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#4f46e5">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Study Hub">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <title>IISc Study Hub</title>
+  <meta name="description" content="Personal study companion for an IISc BS (Research) student: timetable, planner, focus timer, courses, CGPA, internships and a coding lab.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%234f46e5'/%3E%3Ctext x='32' y='42' font-size='28' font-family='Segoe UI,Arial' font-weight='700' fill='white' text-anchor='middle'%3ESH%3C/text%3E%3C/svg%3E">
+  <script>
+    /* apply the saved theme before first paint to avoid a flash */
+    try {
+      var p = localStorage.getItem("iiscStudyHub.theme") || "auto";
+      var d = p === "dark" || (p === "auto" && window.matchMedia && matchMedia("(prefers-color-scheme: dark)").matches);
+      document.documentElement.setAttribute("data-theme", d ? "dark" : "light");
+    } catch (e) {}
+    /* installable app (phone/tablet): only when served from a website, not from the OneDrive folder */
+    if (/^https?:$/.test(location.protocol)) {
+      var m = document.createElement("link"); m.rel = "manifest"; m.href = "manifest.webmanifest";
+      document.head.appendChild(m);
+    }
+  </script>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <div id="app" class="app"></div>
+  <div id="modal-root"></div>
+  <div id="toast-root" class="toast-root" aria-live="polite"></div>
+  <noscript><p style="padding:24px">IISc Study Hub needs JavaScript turned on.</p></noscript>
+
+  <!-- reference data (generated from data/src/*.json — see tools/build_data.py) -->
+  <script src="data/courses.js"></script>
+  <script src="data/opportunities.js"></script>
+  <script src="data/coding.js"></script>
+  <script src="data/guides.js"></script>
+
+  <!-- app -->
+  <script src="js/core.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/markdown.js"></script>
+  <script src="js/domain.js"></script>
+  <script src="js/timer.js"></script>
+  <script src="js/backup.js"></script>
+  <script src="js/search.js"></script>
+  <script src="js/pages/dashboard.js"></script>
+  <script src="js/pages/timetable.js"></script>
+  <script src="js/pages/planner.js"></script>
+  <script src="js/pages/inbox.js"></script>
+  <script src="js/pages/focus.js"></script>
+  <script src="js/pages/courses.js"></script>
+  <script src="js/pages/programme.js"></script>
+  <script src="js/pages/grades.js"></script>
+  <script src="js/pages/notes.js"></script>
+  <script src="js/pages/guide.js"></script>
+  <script src="js/pages/opps.js"></script>
+  <script src="js/pages/cv.js"></script>
+  <script src="js/coding-runner.js"></script>
+  <script src="js/pages/coding.js"></script>
+  <script src="js/pages/settings.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
