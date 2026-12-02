@@ -25,7 +25,7 @@
           <li>On the device with the newest data: <b>Download backup</b> above${App.backup.canShareFile() ? " (choose <i>OneDrive</i> in the share sheet)" : ""}. Save it in your OneDrive.</li>
           <li>On the other device: <b>Restore from file</b> and pick that backup from OneDrive.</li>
         </ol>
-        <p class="tiny muted mb-0">The app tells you if the backup is older than the data already on that device.${here ? "" : " The laptop app opened from the OneDrive folder keeps its data separate from the website version."}</p>
+        <p class="tiny muted mb-0">The app tells you if the backup is older than the data already on that device.${here ? "" : " The laptop app keeps its data separate from the website version."}</p>
       </div></div>`;
   }
 
