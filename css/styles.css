@@ -272,6 +272,8 @@ label.field .hint { font-weight: 400; color: var(--muted); font-size: 12px; }
 }
 .chip:hover { border-color: var(--accent); color: var(--text); }
 .chip.active { background: var(--accent); border-color: var(--accent); color: var(--accent-text); }
+.opp-card.dim { opacity: .6; }
+.opp-card.dim:hover { opacity: 1; }
 .chips { display: flex; flex-wrap: wrap; gap: 6px; }
 .course-chip {
   --c: 230;

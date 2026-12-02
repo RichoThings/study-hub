@@ -2,7 +2,8 @@
 window.IISC_DATA_OPPS = {
  "meta": {
   "lastUpdated": "2026-11-28",
-  "notes": "Compiled on 28 Nov 2026 from official pages where they could be reached; 'verified' is true only where the key facts were confirmed on the organiser's own page that day. Dates change every cycle, so re-check the official link before applying. deadline2027 is the official deadline of the 2027 cycle (summer-2027 internships; exams and admissions held in 2027) and may already be past; opens/closes give the typical annual window from the latest cycle (approximate where cycleNote says so). minYear/maxYear are your IISc year of study when you apply (year 5 = optional MS year). Left out because they are discontinued, paused or closed to IISc BS students: TIFR Mumbai VSRP (suspended), DAAD WISE (no call since 2023), Khorana Program and Viterbi-India (no summer-2027 call), S.N. Bose Scholars (on hold), ISTA ISTernship (paused for 2026-27; ISTA's year-round internships are listed instead), Mitacs Globalink (India stream limited to B.E./B.Tech at listed institutions), EPFL ERIP (partner universities only), Amgen Scholars Europe and Tohoku T-SRIP (not open to Indian universities), MLH Fellowship (not open to India/APAC), Google STEP and Generation Google Scholarship (CS-only), Microsoft Engage (no edition since 2022), Amazon ML Summer School (engineering students only), Imagine Cup (now a startup contest), KVPY (discontinued in 2022), Fulbright-Nehru (no category fits a new BS graduate). Not verified this session, so not listed: summer programmes at IISERs, NISER, ISI, HRI, IUCAA, NCBS, BARC and CSIR labs (NCL, CCMB), IIT Gandhinagar SRIP, IIT Bombay and IIT Madras summer fellowships, and the Reliance Foundation UG scholarship; you can still approach their faculty directly (see the self-arranged summer project entry)."
+  "notes": "Compiled on 28 Nov 2026 from official pages where they could be reached; 'verified' is true only where the key facts were confirmed on the organiser's own page that day. Dates change every cycle, so re-check the official link before applying. deadline2027 is the official deadline of the 2027 cycle (summer-2027 internships; exams and admissions held in 2027) and may already be past; opens/closes give the typical annual window from the latest cycle (approximate where cycleNote says so). minYear/maxYear are your IISc year of study when you apply (year 5 = optional MS year). Left out because they are discontinued, paused or closed to IISc BS students: TIFR Mumbai VSRP (suspended), DAAD WISE (no call since 2023), Khorana Program and Viterbi-India (no summer-2027 call), S.N. Bose Scholars (on hold), ISTA ISTernship (paused for 2026-27; ISTA's year-round internships are listed instead), Mitacs Globalink (India stream limited to B.E./B.Tech at listed institutions), EPFL ERIP (partner universities only), Amgen Scholars Europe and Tohoku T-SRIP (not open to Indian universities), MLH Fellowship (not open to India/APAC), Google STEP and Generation Google Scholarship (CS-only), Microsoft Engage (no edition since 2022), Amazon ML Summer School (engineering students only), Imagine Cup (now a startup contest), KVPY (discontinued in 2022), Fulbright-Nehru (no category fits a new BS graduate). Not verified this session, so not listed: summer programmes at IISERs, NISER, ISI, HRI, IUCAA, NCBS, BARC and CSIR labs (NCL, CCMB), IIT Gandhinagar SRIP, IIT Bombay and IIT Madras summer fellowships; you can still approach their faculty directly (see the self-arranged summer project entry). Scholarships (stage 'during') were added on 2 Dec 2026: only those marked verified were confirmed on the organiser's own page; others come from the NSP, Buddy4Study or news reports because the official sites would not load. Skipped as not open to an IISc BS science student: Foundation for Excellence (engineering/medicine/law), Narotam Sekhsaria (postgraduate loan), ONGC/IOCL/NTPC (engineering, medicine or MBA), PM Scholarship for CAPF/RPF wards (professional courses), Vidyadhan (selects after Class 10), Google (CS only).",
+  "scholarshipsUpdated": "2026-12-02"
  },
  "opportunities": [
   {
@@ -137,7 +138,15 @@ window.IISC_DATA_OPPS = {
    ],
    "tips": "Use the mentorship grant to fund an unpaid summer internship outside IISc, for example at PRL, a TIFR centre or an IISER.",
    "verified": false,
-   "source": "IISc UG Student Information Handbook 2025-26 (Table 7.1) and https://www.iisc.ac.in/wp-content/uploads/2026/11/SIH-2026-UG-Programs-signed-Nov-2026.pdf"
+   "source": "IISc UG Student Information Handbook 2025-26 (Table 7.1) and https://www.iisc.ac.in/wp-content/uploads/2026/11/SIH-2026-UG-Programs-signed-Nov-2026.pdf",
+   "stage": "during",
+   "basis": "merit",
+   "amountPerYear": 80000,
+   "gender": "any",
+   "incomeMaxLakh": null,
+   "categories": null,
+   "states": null,
+   "renewal": "No active F/X grade and a previous-year GPA of 7 or more (assessed on 31 July)."
   },
   {
    "id": "iisc-private-fellowships",
@@ -168,7 +177,10 @@ window.IISC_DATA_OPPS = {
    ],
    "tips": "Set a recurring reminder for August: missing the renewal window means losing that year's fellowship.",
    "verified": true,
-   "source": "https://odaa.iisc.ac.in/fellowships/ https://www.iisc.ac.in/wp-content/uploads/2026/11/SIH-2026-UG-Programs-signed-Nov-2026.pdf"
+   "source": "https://odaa.iisc.ac.in/fellowships/ https://www.iisc.ac.in/wp-content/uploads/2026/11/SIH-2026-UG-Programs-signed-Nov-2026.pdf",
+   "stage": "during",
+   "basis": "merit",
+   "renewal": "CGPA 6 or more, no active F/X grade, and a renewal request in SAP between 1 and 31 August."
   },
   {
    "id": "iisc-travel-competition-support",
@@ -199,7 +211,9 @@ window.IISC_DATA_OPPS = {
    ],
    "tips": "GARP can be used only once, so keep it for your most important conference, usually in year 4 or 5.",
    "verified": true,
-   "source": "https://www.iisc.ac.in/wp-content/uploads/2026/11/SIH-2026-UG-Programs-signed-Nov-2026.pdf https://www.iisc.ac.in/events/iisc-ug-students-score-high-at-plancks/"
+   "source": "https://www.iisc.ac.in/wp-content/uploads/2026/11/SIH-2026-UG-Programs-signed-Nov-2026.pdf https://www.iisc.ac.in/events/iisc-ug-students-score-high-at-plancks/",
+   "stage": "during",
+   "basis": "merit"
   },
   {
    "id": "ias-srfp",
@@ -2262,6 +2276,1035 @@ window.IISC_DATA_OPPS = {
    "tips": "Apply in the fall of year 4 (or in year 5 after the MS). Research experience and letters from research supervisors matter most, so IISc summer projects and the BS thesis count. Check each programme's GRE policy: MIT Physics recommends but does not require it.",
    "verified": true,
    "source": "https://oge.mit.edu/programs/physics/"
+  },
+  {
+   "id": "csss-pm-usp",
+   "name": "PM-USP Central Sector Scheme of Scholarship for College and University Students (CSSS)",
+   "org": "Ministry of Education, Department of Higher Education (via National Scholarship Portal)",
+   "type": "scholarship",
+   "region": "india",
+   "location": "Government of India, paid by DBT to your bank account",
+   "fields": [
+    "all"
+   ],
+   "minYear": 1,
+   "maxYear": 1,
+   "eligibility": "Above the 80th percentile of successful Class XII candidates in your stream on your board. Family income up to Rs 4.5 lakh a year. Regular course, not distance. No drop year after Class XII. Not receiving any other scholarship or fee reimbursement. Fresh applications only in the first year of the degree; renew in later years.",
+   "opens": "06-02",
+   "closes": "12-31",
+   "deadline2027": "2026-12-31",
+   "cycleNote": "On 2 Dec 2026 the NSP 'All Scholarships' table shows the 2026-27 cycle open from 02-06-2026, with student applications until 31-12-2026 and institute verification until 15-01-2027. The NSP announcements page still says the fresh deadline is 30-11-2026, so the date was probably extended; check the portal. The FAQ pays Rs 12,000 a year for the first three UG years and Rs 20,000 at PG level. It is unclear whether a 4-year BS gets Rs 12,000 or Rs 20,000 in year 4.",
+   "duration": "Annual, renewable year to year, up to 5 years in total",
+   "funding": "Rs 12,000 a year for UG years 1-3; Rs 20,000 a year at PG level",
+   "link": "https://scholarships.gov.in/",
+   "description": "The main central merit-cum-means scholarship for students just out of Class XII. A 2026-batch IISc first-year who meets the Class XII percentile and income rules can still apply in the 2026-27 cycle.",
+   "howToApply": [
+    "Complete One Time Registration (OTR) on scholarships.gov.in with Aadhaar",
+    "Fill the CSSS fresh application and upload documents",
+    "IISc's institute nodal officer verifies it on NSP",
+    "Renew on NSP every year with the previous year's marksheet"
+   ],
+   "tips": "Apply before 31 Dec 2026 and tell the UG Office so they verify it on time. It cannot be combined with INSPIRE-SHE or other scholarships, so compare amounts first.",
+   "verified": true,
+   "source": "https://scholarships.gov.in/public/All-Scholarships ; https://scholarships.gov.in/student-announcements ; https://scholarships.gov.in/public/schemeGuidelines/FAQ_DOHE_CSSS.pdf",
+   "stage": "during",
+   "basis": "merit-cum-means",
+   "incomeMaxLakh": 4.5,
+   "gender": "any",
+   "categories": null,
+   "states": null,
+   "amountPerYear": 12000,
+   "renewal": "At least 50% marks and 75% attendance each year; apply for renewal on NSP every year",
+   "documents": [
+    "Class XII marksheet",
+    "Family income certificate",
+    "Caste certificate (if reserved category)",
+    "Disability certificate (if applicable)",
+    "Aadhaar and Aadhaar-seeded bank account"
+   ]
+  },
+  {
+   "id": "top-class-sc",
+   "name": "Central Sector Scholarship of Top Class Education for SC Students",
+   "org": "Ministry of Social Justice and Empowerment (via NSP)",
+   "type": "scholarship",
+   "region": "india",
+   "location": "Government of India, DBT",
+   "fields": [
+    "all"
+   ],
+   "minYear": 1,
+   "maxYear": 1,
+   "eligibility": "SC students admitted to a notified 'top class' institute. Family income up to Rs 8 lakh a year. Fresh awards are for first-year students only. At most two children per family. Notified institutes include Institutions of National Importance, NIRF top-100 and NAAC A+/A++ institutes.",
+   "opens": "06-01",
+   "closes": "12-31",
+   "deadline2027": "2026-12-31",
+   "cycleNote": "The NSP table (Nov 2026) lists the 2026-27 window as 01-06-2026 to 31-12-2026. Buddy4Study gives 31-10-2026, so check NSP. The 2025 revised benefits come from news reports. I could not confirm IISc is on the notified institute list (the socialjustice.gov.in site returned 503). IISc meets the NIRF top-100 criterion, but ask the UG Office.",
+   "duration": "Whole course, subject to promotion each year",
+   "funding": "Full tuition and non-refundable fees (capped at Rs 2 lakh a year at private institutes) plus an academic allowance of Rs 86,000 in year 1 and Rs 41,000 in each later year",
+   "link": "https://scholarships.gov.in/",
+   "description": "A larger central scholarship for SC students at premier institutes, covering fees, living costs and a computer. If IISc is notified, it pays far more than the regular post-matric scheme.",
+   "howToApply": [
+    "Ask the IISc UG Office whether IISc is notified and has slots for 2026-27",
+    "Apply on NSP under Ministry of Social Justice and Empowerment",
+    "IISc verifies the application, then the Ministry does"
+   ],
+   "tips": "SC students are already exempt from IISc tuition, so the allowance is the main benefit. Apply in first year, because later-year fresh applications are not accepted.",
+   "verified": false,
+   "source": "https://scholarships.gov.in/public/All-Scholarships ; https://news.careers360.com/centre-revises-top-class-scholarship-guidelines-sc-students-directly-pay-tuition-fee-other-charges-up-rs-2-lakh-iit-iim-aiims-nlu ; https://www.buddy4study.com/scholarship/nsp-central-sector-scholarship-of-top-class-education-for-sc-students-2026",
+   "stage": "during",
+   "basis": "category",
+   "incomeMaxLakh": 8,
+   "gender": "any",
+   "categories": [
+    "SC"
+   ],
+   "states": null,
+   "amountPerYear": 41000,
+   "renewal": "Must be promoted to the next year; stops if you fail or change institute",
+   "documents": [
+    "Caste certificate",
+    "Income certificate (Tehsildar or above)",
+    "Admission proof",
+    "Class XII marksheet",
+    "Fee structure",
+    "Bank details",
+    "Affidavit that you are not the third sibling claiming it"
+   ]
+  },
+  {
+   "id": "top-class-st",
+   "name": "National Scholarship for Higher Education of ST Students (Top Class)",
+   "org": "Ministry of Tribal Affairs (via NSP)",
+   "type": "scholarship",
+   "region": "india",
+   "location": "Government of India, DBT",
+   "fields": [
+    "all"
+   ],
+   "minYear": 1,
+   "maxYear": 5,
+   "eligibility": "ST students admitted on merit to a notified institute. IISc Bangalore is listed for 'All Courses' in the annexure of the 2021-22 to 2025-26 guidelines. Family income up to Rs 6 lakh a year. No slot limit per institute. You cannot also hold another Centre or State scholarship for the same course.",
+   "opens": "06-01",
+   "closes": "12-31",
+   "deadline2027": "2026-12-31",
+   "cycleNote": "The NSP table (Nov 2026) shows the 2026-27 scholarship open 01-06-2026 to 31-12-2026. The guideline I read covers 2021-22 to 2025-26 and came from a copy hosted by BIT Mesra. The 2026-27 rules or institute list may have changed. The guideline does not say fresh awards are first-year only.",
+   "duration": "Whole course, subject to satisfactory performance",
+   "funding": "Full tuition and fees (government institutes), Rs 3,000 a month stipend, Rs 5,000 a year for books, and Rs 45,000 one-time for a computer",
+   "link": "https://scholarships.gov.in/",
+   "description": "The ST counterpart of the Top Class scheme, and IISc is on its listed institutes. It gives a monthly stipend and a laptop grant, which suits an IISc ST student.",
+   "howToApply": [
+    "Register (OTR) on scholarships.gov.in",
+    "Apply under Ministry of Tribal Affairs, National Scholarship (Top Class)",
+    "IISc verifies the application, then MoTA approves it"
+   ],
+   "tips": "Students at notified institutes cannot use the ST post-matric scheme, so apply here instead.",
+   "verified": false,
+   "source": "https://bitmesra.ac.in/UploadedDocuments/pratyush_869/files/Scholarship/4_%20Scheme%20Guidelines%20for%20Top%20Class%20ST%20Students.pdf ; https://scholarships.gov.in/public/All-Scholarships",
+   "stage": "during",
+   "basis": "category",
+   "incomeMaxLakh": 6,
+   "gender": "any",
+   "categories": [
+    "ST"
+   ],
+   "states": null,
+   "amountPerYear": 41000,
+   "renewal": "Satisfactory performance certified by the institute each year",
+   "documents": [
+    "ST certificate",
+    "Income certificate (previous financial year)",
+    "Admission proof",
+    "Class XII marksheet",
+    "Aadhaar-seeded bank account"
+   ]
+  },
+  {
+   "id": "pm-yasasvi-top-class-college",
+   "name": "PM YASASVI Central Sector Scheme of Top Class Education in College for OBC, EBC and DNT Students",
+   "org": "Ministry of Social Justice and Empowerment, Backward Classes Division (via NSP)",
+   "type": "scholarship",
+   "region": "india",
+   "location": "Government of India, DBT",
+   "fields": [
+    "all"
+   ],
+   "minYear": 1,
+   "maxYear": 1,
+   "eligibility": "OBC, EBC or DNT students admitted to a notified top-class institute (central institutes, NIRF top-100, NAAC A+/A++). Parental income up to Rs 2.5 lakh a year from all sources. At most two siblings per family.",
+   "opens": "06-01",
+   "closes": "12-31",
+   "deadline2027": "2026-12-31",
+   "cycleNote": "The NSP table (Nov 2026) shows 01-06-2026 to 31-12-2026, while Buddy4Study shows 31-10-2026 and 'closed'. I could not confirm that IISc is on the notified list or whether fresh awards are first-year only; both are assumed from similar schemes.",
+   "duration": "Whole course, subject to promotion",
+   "funding": "Tuition and non-refundable fees up to Rs 2 lakh a year, Rs 3,000 a month living allowance, Rs 5,000 a year for books, and up to Rs 45,000 one-time for a computer",
+   "link": "https://scholarships.gov.in/",
+   "description": "The OBC/EBC/DNT version of the Top Class scheme. It pays fees and living costs at premier institutes for low-income families.",
+   "howToApply": [
+    "Check with the IISc UG Office that IISc is notified",
+    "Apply on NSP under PM YASASVI Top Class (College)",
+    "IISc verifies, then the Ministry"
+   ],
+   "tips": "Do not confuse it with 'Top Class Education in Schools', which is for Class 9/11 students.",
+   "verified": false,
+   "source": "https://scholarships.gov.in/public/All-Scholarships ; https://www.buddy4study.com/scholarship/pm-yasasvi-central-sector-scheme-of-top-class-education-in-college-for-obc-ebc-and-dnt-students",
+   "stage": "during",
+   "basis": "category",
+   "incomeMaxLakh": 2.5,
+   "gender": "any",
+   "categories": [
+    "OBC"
+   ],
+   "states": null,
+   "amountPerYear": 41000,
+   "renewal": "Promotion to the next year required",
+   "documents": [
+    "OBC/EBC/DNT certificate",
+    "Income certificate",
+    "Admission proof and fee structure",
+    "Marksheets",
+    "Bank passbook",
+    "Affidavit on siblings"
+   ]
+  },
+  {
+   "id": "post-matric-pwd",
+   "name": "Post Matric Scholarship for Students with Disabilities",
+   "org": "Department of Empowerment of Persons with Disabilities (DEPwD), via NSP",
+   "type": "scholarship",
+   "region": "india",
+   "location": "Government of India, DBT",
+   "fields": [
+    "all"
+   ],
+   "minYear": 1,
+   "maxYear": 5,
+   "eligibility": "Benchmark disability of 40% or more with a UDID card. Family income up to Rs 2.5 lakh a year. Indian national. Must not be receiving another scholarship or stipend. At most two disabled children of the same parents.",
+   "opens": "07-25",
+   "closes": "12-31",
+   "deadline2027": "2026-12-31",
+   "cycleNote": "The NSP table (Nov 2026) shows the 2026-27 window as 25-07-2026 to 31-12-2026, with institute verification until 15-01-2027. Disabled students must first consent on the UDID portal before applying.",
+   "duration": "Annual; apply or renew each year",
+   "funding": "Hosteller maintenance Rs 1,200 a month (Rs 650 for day scholars), disability allowance Rs 2,000-4,000 a year, books Rs 1,500 a year, and fee reimbursement up to Rs 1.4 lakh plus Rs 10,000 other fees",
+   "link": "https://scholarships.gov.in/",
+   "description": "The central disability scholarship for students above Class X, open in every year of the degree.",
+   "howToApply": [
+    "Get a UDID card and give consent on the UDID portal",
+    "Register (OTR) on NSP and apply under DEPwD Post Matric",
+    "IISc verifies the application"
+   ],
+   "tips": "If your family income is above Rs 2.5 lakh but within Rs 8 lakh, look at the Top Class scheme for students with disabilities instead.",
+   "verified": true,
+   "source": "https://depwd.gov.in/en/scholarship-post-matric/ ; https://scholarships.gov.in/public/All-Scholarships",
+   "stage": "during",
+   "basis": "category",
+   "incomeMaxLakh": 2.5,
+   "gender": "any",
+   "categories": [
+    "PwD"
+   ],
+   "states": null,
+   "amountPerYear": 20000,
+   "renewal": "Apply again each year on NSP",
+   "documents": [
+    "UDID card",
+    "Aadhaar",
+    "Income certificate",
+    "Previous marksheet",
+    "Fee receipt",
+    "Bank details"
+   ]
+  },
+  {
+   "id": "top-class-pwd",
+   "name": "Scholarship for Top Class Education for Students with Disabilities",
+   "org": "Department of Empowerment of Persons with Disabilities (DEPwD), via NSP",
+   "type": "scholarship",
+   "region": "india",
+   "location": "Government of India, DBT",
+   "fields": [
+    "all"
+   ],
+   "minYear": 1,
+   "maxYear": 5,
+   "eligibility": "Benchmark disability of 40% or more (UDID card). Family income up to Rs 8 lakh a year. Studying a graduate, PG or diploma course at a notified institute. Must not be receiving another scholarship or stipend.",
+   "opens": "06-01",
+   "closes": "12-31",
+   "deadline2027": "2026-12-31",
+   "cycleNote": "The NSP table (Nov 2026) shows 01-06-2026 to 31-12-2026. The DEPwD page does not list the notified institutes, so IISc's inclusion is unconfirmed. Whether later-year students can apply fresh is also unconfirmed.",
+   "duration": "Course duration, subject to renewal",
+   "funding": "Fees up to Rs 1.9 lakh a year, maintenance Rs 3,000 a month (hostel), disability allowance Rs 2,000 a month, books Rs 5,000 a year, computer up to Rs 45,000 and aids up to Rs 30,000",
+   "link": "https://scholarships.gov.in/",
+   "description": "A larger disability scholarship for students at premier institutes, with a higher income limit than the post-matric scheme.",
+   "howToApply": [
+    "Confirm with the UG Office that IISc is a notified institute",
+    "Give consent on the UDID portal",
+    "Apply on NSP under DEPwD Top Class"
+   ],
+   "tips": "Compare with the post-matric scheme; you can hold only one.",
+   "verified": false,
+   "source": "https://depwd.gov.in/en/scholarship-top-class/ ; https://scholarships.gov.in/public/All-Scholarships",
+   "stage": "during",
+   "basis": "category",
+   "incomeMaxLakh": 8,
+   "gender": "any",
+   "categories": [
+    "PwD"
+   ],
+   "states": null,
+   "amountPerYear": 65000,
+   "renewal": "Satisfactory progress each year",
+   "documents": [
+    "UDID card",
+    "Aadhaar",
+    "Income certificate",
+    "Admission proof and fee structure",
+    "Bank details"
+   ]
+  },
+  {
+   "id": "ishan-uday-ner",
+   "name": "Ishan Uday Special Scholarship Scheme for North Eastern Region",
+   "org": "University Grants Commission (via NSP)",
+   "type": "scholarship",
+   "region": "india",
+   "location": "Government of India, DBT",
+   "fields": [
+    "all"
+   ],
+   "minYear": 1,
+   "maxYear": 1,
+   "eligibility": "Domicile of a North-Eastern state, with Class XII passed from a school in the NER. First-year student in a first UG degree, full-time, at an eligible institution (Institutions of National Importance and fully government-funded degree-awarding institutes qualify). Parental income below Rs 4.5 lakh a year. Selection by state-wise Class XII merit.",
+   "opens": "09-16",
+   "closes": "12-31",
+   "deadline2027": "2026-12-31",
+   "cycleNote": "The NSP table (Nov 2026) shows the 2026-27 window as 16-09-2026 to 31-12-2026. Amounts come from the 2023-24 guidelines hosted on NSP. Some aggregators quote 31-10-2026; trust NSP.",
+   "duration": "Whole UG programme (UG part only for integrated or dual degrees)",
+   "funding": "Rs 8,000 a month for 10 months (Rs 80,000 a year)",
+   "link": "https://scholarships.gov.in/",
+   "description": "A large UGC scholarship for NER students in their first UG degree anywhere in India. An IISc BS student from the North-East who meets the income limit can get Rs 80,000 a year.",
+   "howToApply": [
+    "Register (OTR) on NSP",
+    "Apply under UGC Ishan Uday in the first year",
+    "Renew on NSP each year with the institute's certificate"
+   ],
+   "tips": "Only one scholarship is allowed; if you hold INSPIRE-SHE or CSSS you must choose.",
+   "verified": true,
+   "source": "https://scholarships.gov.in/public/schemeGuidelines/Guidelines_ISHAN%20UDAY_2324.pdf ; https://scholarships.gov.in/public/All-Scholarships",
+   "stage": "during",
+   "basis": "merit-cum-means",
+   "incomeMaxLakh": 4.5,
+   "gender": "any",
+   "categories": null,
+   "states": [
+    "Arunachal Pradesh",
+    "Assam",
+    "Manipur",
+    "Meghalaya",
+    "Mizoram",
+    "Nagaland",
+    "Sikkim",
+    "Tripura"
+   ],
+   "amountPerYear": 80000,
+   "renewal": "Successful completion of each year, good conduct and attendance; renewal application on NSP",
+   "documents": [
+    "NER domicile certificate",
+    "Income certificate",
+    "Class X and XII marksheets",
+    "Admission proof",
+    "Aadhaar-seeded bank account"
+   ]
+  },
+  {
+   "id": "post-matric-sc-st-obc-minority",
+   "name": "Post-Matric Scholarships for SC, ST, OBC and Minority Students",
+   "org": "Union ministries (Social Justice, Tribal Affairs, Minority Affairs), run through state governments",
+   "type": "scholarship",
+   "region": "india",
+   "location": "Centre and your home state; apply on your state's portal or NSP",
+   "fields": [
+    "all"
+   ],
+   "minYear": 1,
+   "maxYear": 5,
+   "eligibility": "SC, ST, OBC or notified-minority students studying after Class X. Typical income caps are Rs 2.5 lakh a year for SC, ST and OBC and Rs 2 lakh for minorities; some states set their own higher caps. You must apply through the portal of your domicile state.",
+   "opens": null,
+   "closes": null,
+   "deadline2027": null,
+   "cycleNote": "Each state sets its own window for 2026-27; for example, Punjab's SC deadline was reported as 15-11-2026. A proposal to raise the SC income limit to Rs 4.5 lakh had not been confirmed as in force. ST students at notified institutes like IISc must use Top Class ST instead. I did not read these schemes' official guidelines.",
+   "duration": "Annual, renewable for the whole course",
+   "funding": "Reimbursement of compulsory fees plus a monthly maintenance allowance; rates vary by course group and state",
+   "link": "https://scholarships.gov.in/",
+   "description": "The standard need-based scholarships for reserved-category and minority students. The amount is smaller than the Top Class schemes, but the eligibility is wider.",
+   "howToApply": [
+    "Find your home state's scholarship portal (Karnataka uses SSP; many states use NSP)",
+    "Apply for fresh in first year and renew every year",
+    "IISc verifies your enrolment"
+   ],
+   "tips": "If you qualify for a Top Class scheme, it usually pays more; most states do not let you hold both.",
+   "verified": false,
+   "source": "https://news.careers360.com/post-matric-scholarship-pms-for-sc-rules-change-msje-course-fee-cap-4-5-lakh-income-limit-next-year-social-justice-and-empowerment ; https://www.myscheme.gov.in/schemes/postsm",
+   "stage": "during",
+   "basis": "category",
+   "incomeMaxLakh": 2.5,
+   "gender": "any",
+   "categories": [
+    "SC",
+    "ST",
+    "OBC",
+    "minority"
+   ],
+   "states": null,
+   "amountPerYear": null,
+   "renewal": "Pass the previous year; renew every year",
+   "documents": [
+    "Caste or minority certificate",
+    "Income certificate",
+    "Domicile certificate",
+    "Previous marksheet",
+    "Fee receipt",
+    "Aadhaar-seeded bank account"
+   ]
+  },
+  {
+   "id": "karnataka-ssp-post-matric",
+   "name": "Karnataka State Scholarship Portal (SSP) Post-Matric Scholarships",
+   "org": "Government of Karnataka (Social Welfare, Tribal Welfare, Backward Classes and Minority departments)",
+   "type": "scholarship",
+   "region": "india",
+   "location": "Government of Karnataka",
+   "fields": [
+    "all"
+   ],
+   "minYear": 1,
+   "maxYear": 5,
+   "eligibility": "Karnataka domicile. SC, ST, OBC (Category 1/2A/3A/3B) or minority students after SSLC. Reported income limits are about Rs 2.5 lakh for SC and ST, Rs 1-2.5 lakh for OBC depending on the category, and Rs 2 lakh for minorities. Also includes fee concession and Vidyasiri food-and-accommodation help.",
+   "opens": null,
+   "closes": null,
+   "deadline2027": null,
+   "cycleNote": "The official portal could not be reached (connection reset). Aggregators report that 2026-27 deadlines differ by department: Social Welfare post-matric until 31-01-2027, and Backward Classes until 30-09-2026. These dates are unverified.",
+   "duration": "Annual, renewable each year",
+   "funding": "Fee reimbursement plus a maintenance or Vidyasiri allowance; varies by department and category",
+   "link": "https://ssp.postmatric.karnataka.gov.in/",
+   "description": "Karnataka's single portal for state post-matric scholarships. It is the place to apply if your domicile is Karnataka.",
+   "howToApply": [
+    "Create an SSP account with Aadhaar and your SSLC register number",
+    "Choose your department's post-matric scheme",
+    "IISc and the department verify the application",
+    "Renew each year on SSP"
+   ],
+   "tips": "Students from other states should use their own state's portal; most states run similar domicile-only schemes.",
+   "verified": false,
+   "source": "https://www.agrijob.in/karnataka-post-matric-scholarship-sc-st-obc-minority-guide/ ; https://www.indiascholarships.in/scholarships/post-matric-scholarship-for-sc-students-karnataka",
+   "stage": "during",
+   "basis": "category",
+   "incomeMaxLakh": 2.5,
+   "gender": "any",
+   "categories": [
+    "SC",
+    "ST",
+    "OBC",
+    "minority"
+   ],
+   "states": [
+    "Karnataka"
+   ],
+   "amountPerYear": null,
+   "renewal": "Pass each year; renew on SSP",
+   "documents": [
+    "Caste and income certificate (RD number)",
+    "Aadhaar",
+    "SSLC and PUC marksheets",
+    "Admission and fee receipt",
+    "Aadhaar-seeded bank account",
+    "Hostel certificate (if claiming Vidyasiri)"
+   ]
+  },
+  {
+   "id": "home-state-scholarships",
+   "name": "Home-state merit and post-matric scholarships (non-Karnataka students)",
+   "org": "Your domicile state government",
+   "type": "scholarship",
+   "region": "india",
+   "location": "Your home state (paid even when you study at IISc)",
+   "fields": [
+    "all"
+   ],
+   "minYear": 1,
+   "maxYear": 5,
+   "eligibility": "Domicile of the state. Rules differ: many states run merit or merit-cum-means scholarships for students who studied there (for example West Bengal's Swami Vivekananda scheme), plus state post-matric schemes for SC, ST, OBC and minorities.",
+   "opens": null,
+   "closes": null,
+   "deadline2027": null,
+   "cycleNote": "Not researched state by state. Some states list their schemes on NSP; others run their own portals.",
+   "duration": "Usually annual and renewable",
+   "funding": "Varies by state",
+   "link": "https://scholarships.gov.in/",
+   "description": "Most states fund their own domiciles studying anywhere in India. These are easy to miss when you study out of state at IISc.",
+   "howToApply": [
+    "Search your state's scholarship portal for the 2026-27 cycle",
+    "Get a domicile and income certificate from your home district",
+    "Ask the IISc UG Office to verify enrolment"
+   ],
+   "tips": "Check whether your state's scheme can be combined with central schemes before applying.",
+   "verified": false,
+   "source": "https://scholarships.gov.in/",
+   "stage": "during",
+   "basis": "merit-cum-means",
+   "incomeMaxLakh": null,
+   "gender": "any",
+   "categories": null,
+   "states": null,
+   "amountPerYear": null,
+   "renewal": "",
+   "documents": [
+    "Domicile certificate",
+    "Income certificate",
+    "Marksheets",
+    "Bonafide certificate from IISc"
+   ],
+   "checkNote": "rules differ by state; see your home state's scholarship portal"
+  },
+  {
+   "id": "lic-golden-jubilee",
+   "name": "LIC Golden Jubilee Scholarship Scheme (General Scholarship)",
+   "org": "LIC Golden Jubilee Foundation",
+   "type": "scholarship",
+   "region": "india",
+   "location": "LIC of India (selected by LIC divisional offices)",
+   "fields": [
+    "all"
+   ],
+   "minYear": 1,
+   "maxYear": 1,
+   "eligibility": "Class XII passed with at least 60% (or equivalent CGPA) in the last three academic years. First year of a degree in 'graduation in any discipline' or an integrated course. Parental income up to Rs 4.5 lakh a year. Not already receiving a scholarship from another trust; government scholarships are allowed. Usually one student per family.",
+   "opens": "08-01",
+   "closes": "09-30",
+   "deadline2027": null,
+   "cycleNote": "The 2026 scheme document set 30 Sep 2026; news reports say it was extended to 15 Oct 2026. The window is closed. It is open only to students entering first year, so a 2026-batch student who missed it cannot apply in 2027.",
+   "duration": "Whole course, excluding internship periods",
+   "funding": "Rs 20,000 a year for graduation in any discipline, paid in two instalments of Rs 10,000",
+   "link": "https://licindia.in/documents/d/guest/golden-jubilee-scholarship-scheme-2026",
+   "description": "LIC's need-based scholarship for low-income families, covering BSc-type degrees. If selected, it lasts the whole course.",
+   "howToApply": [
+    "Apply online on LIC's Golden Jubilee portal in the first year",
+    "Your LIC division shortlists on Class XII marks and income",
+    "Claim the second instalment with semester results"
+   ],
+   "tips": "For renewal you need at least 50% (or equivalent CGPA) with no failed or grace-passed subjects. An X or F grade at IISc can stop it.",
+   "verified": true,
+   "source": "https://licindia.in/documents/d/guest/golden-jubilee-scholarship-scheme-2026 ; https://www.pw.live/news/lic-golden-jubilee-scholarship-2026",
+   "stage": "during",
+   "basis": "merit-cum-means",
+   "incomeMaxLakh": 4.5,
+   "gender": "any",
+   "categories": null,
+   "states": null,
+   "amountPerYear": 20000,
+   "renewal": "At least 50% marks or equivalent CGPA, pass all subjects each semester (no grace or backlog clears), regular attendance",
+   "documents": [
+    "Class XII marksheet",
+    "Income certificate from a revenue authority",
+    "Admission proof",
+    "Bank account details and cancelled cheque"
+   ]
+  },
+  {
+   "id": "reliance-foundation-ug",
+   "name": "Reliance Foundation Undergraduate Scholarships",
+   "org": "Reliance Foundation",
+   "type": "scholarship",
+   "region": "india",
+   "location": "Reliance Foundation (private CSR)",
+   "fields": [
+    "all"
+   ],
+   "minYear": 1,
+   "maxYear": 1,
+   "eligibility": "Resident Indian. At least 60% in Class XII. First year of a regular, full-time UG degree in any stream in 2026-27. Household income below Rs 15 lakh. Must take the online aptitude test.",
+   "opens": "08-14",
+   "closes": "10-05",
+   "deadline2027": null,
+   "cycleNote": "The 2026-27 cycle ran 14 Aug to 5 Oct 2026 and is closed. It is first-year only, so a 2026 batch student who missed it is no longer eligible. The official site did not render its content, so the facts come from Buddy4Study, the application partner, and press reports.",
+   "duration": "Duration of the UG degree",
+   "funding": "Up to Rs 2,00,000 over the degree",
+   "link": "https://www.scholarships.reliancefoundation.org/",
+   "description": "A large merit-cum-means UG scholarship for any stream. Selection is through an aptitude test, with a family income limit of Rs 15 lakh.",
+   "howToApply": [
+    "Apply on the Reliance Foundation scholarship portal (via Buddy4Study) in the first year",
+    "Book and take the online aptitude test",
+    "Shortlisted students are verified"
+   ],
+   "tips": "There is a practice test a week before; the application is incomplete until you take the test.",
+   "verified": false,
+   "source": "https://www.buddy4study.com/article/reliance-foundation-ug-scholarships ; https://www.tribuneindia.com/news/business/reliance-foundations-prestigious-scholarships-open-for-applications-to-award-5100-first-year-ug-pg-students/",
+   "stage": "during",
+   "basis": "merit-cum-means",
+   "incomeMaxLakh": 15,
+   "gender": "any",
+   "categories": null,
+   "states": null,
+   "amountPerYear": 50000,
+   "renewal": "Continued academic performance (details in award letter)",
+   "documents": [
+    "Photo",
+    "Address proof",
+    "Aadhaar",
+    "Class X and XII marksheets",
+    "Bonafide certificate",
+    "Family income proof",
+    "PAN and bank details after selection"
+   ]
+  },
+  {
+   "id": "kotak-kanya",
+   "name": "Kotak Kanya Scholarship",
+   "org": "Kotak Education Foundation (Kotak Mahindra Group CSR)",
+   "type": "scholarship",
+   "region": "india",
+   "location": "Kotak Education Foundation",
+   "fields": [
+    "all"
+   ],
+   "minYear": 1,
+   "maxYear": 1,
+   "eligibility": "Girls only. At least 75% (or equivalent CGPA) in Class XII. Family income up to Rs 6 lakh a year. First-year admission in 2026-27 to a professional course at an NIRF/NAAC institute of repute. 'Integrated BS-MS/BS-Research at IISER and IISc Bangalore' is named as eligible.",
+   "opens": "07-14",
+   "closes": "12-15",
+   "deadline2027": "2026-12-15",
+   "cycleNote": "Buddy4Study (the application partner) shows the 2026-27 cycle open 14 Jul to 15 Dec 2026. One aggregator said 30 Sep, but Buddy4Study shows 15 Dec. The Kotak Education Foundation page returned no content.",
+   "duration": "Annual until the degree is completed",
+   "funding": "Rs 1,50,000 a year",
+   "link": "https://www.buddy4study.com/page/kotak-kanya-scholarship",
+   "description": "A large scholarship for women that names IISc's BS (Research) explicitly. A first-year woman student who meets the marks and income limits should apply before 15 Dec 2026.",
+   "howToApply": [
+    "Register on Buddy4Study and open the Kotak Kanya page",
+    "Fill the form and upload documents, including house photos",
+    "Shortlisted applicants have an interview or home verification"
+   ],
+   "tips": "Keep the fee structure and the seat-allotment or admission letter from IISc ready. Selection is at the Foundation's discretion.",
+   "verified": false,
+   "source": "https://www.buddy4study.com/article/kotak-kanya-scholarship ; https://news.careers360.com/kotak-kanya-scholarship-2026-provide-rs-15-lakh-year-girl-scholars-from-low-income-families-financial-support-students-eligibility",
+   "stage": "during",
+   "basis": "women",
+   "incomeMaxLakh": 6,
+   "gender": "female",
+   "categories": null,
+   "states": null,
+   "amountPerYear": 150000,
+   "renewal": "Annual renewal based on academic performance",
+   "documents": [
+    "Class XII marksheet",
+    "Parents' income proof and ITR (FY 2025-26, if available)",
+    "2026-27 fee structure",
+    "Bonafide certificate",
+    "Seat allotment or admission document",
+    "Entrance exam scorecard",
+    "Masked Aadhaar",
+    "Bank passbook",
+    "Photo",
+    "Photographs of the house"
+   ]
+  },
+  {
+   "id": "hdfc-parivartan-ecss",
+   "name": "HDFC Bank Parivartan's ECSS Programme (Undergraduate, General)",
+   "org": "HDFC Bank (Parivartan CSR)",
+   "type": "scholarship",
+   "region": "india",
+   "location": "HDFC Bank",
+   "fields": [
+    "all"
+   ],
+   "minYear": 1,
+   "maxYear": 4,
+   "eligibility": "Full-time general UG course (BSc, BA, BCom etc.) at a recognised institution. At least 55% in the last qualifying exam. Family income up to Rs 2.5 lakh a year. Preference for students whose family faced a crisis in the last three years.",
+   "opens": "08-06",
+   "closes": "12-15",
+   "deadline2027": "2026-12-15",
+   "cycleNote": "The 2026-27 cycle opened about 6 Aug 2026. The 31 Oct deadline was extended to 15 Dec 2026 (Buddy4Study and CareerIndia, 4 Nov 2026). The official ECSS site returned 403.",
+   "duration": "One academic year; reapply each year",
+   "funding": "Rs 30,000 (general UG); Rs 50,000 for professional UG",
+   "link": "https://www.buddy4study.com/page/hdfc-bank-parivartans-ecss-programme",
+   "description": "A need-based scholarship for low-income families. BSc-type courses are covered at the 'general UG' rate.",
+   "howToApply": [
+    "Register on Buddy4Study",
+    "Fill the ECSS form and upload documents",
+    "Phone interview and document check for shortlisted students"
+   ],
+   "tips": "Upload crisis proof (death certificate, job loss letter, medical report) if it applies; it improves your chances.",
+   "verified": false,
+   "source": "https://www.buddy4study.com/article/parivartan-ecss-programme ; https://www.careerindia.com/news/hdfc-parivartan-ecss-scholarship-2026-deadline-extended-apply-online-011-68143.html",
+   "stage": "during",
+   "basis": "need",
+   "incomeMaxLakh": 2.5,
+   "gender": "any",
+   "categories": null,
+   "states": null,
+   "amountPerYear": 30000,
+   "renewal": "Reapply in the next cycle",
+   "documents": [
+    "Photo",
+    "2025-26 marksheet",
+    "ID proof",
+    "2026-27 admission proof",
+    "Bank details",
+    "Income certificate or affidavit",
+    "Crisis proof (if any)"
+   ]
+  },
+  {
+   "id": "tata-capital-pankh",
+   "name": "Tata Capital Pankh Scholarship Programme (Graduation)",
+   "org": "Tata Capital Limited (CSR)",
+   "type": "scholarship",
+   "region": "india",
+   "location": "Tata Capital",
+   "fields": [
+    "all"
+   ],
+   "minYear": 1,
+   "maxYear": 4,
+   "eligibility": "Indian students in a UG degree at a recognised institution. At least 60% in the previous year, class or semester. Family income up to Rs 4 lakh a year. Preference for girls, PwD, SC/ST and single-parent or orphan students.",
+   "opens": null,
+   "closes": "12-15",
+   "deadline2027": "2026-12-15",
+   "cycleNote": "Buddy4Study shows the 2026-27 deadline as 15 Dec 2026. Some news items said 26 Oct 2026, so it was likely extended. The award is a share of fees, so check that IISc's annual fees are high enough to reach the cap.",
+   "duration": "One academic year; reapply each year",
+   "funding": "60-80% marks: up to 80% of fees or Rs 12,000; 80-90%: up to 90% or Rs 15,000; above 90%: up to 100% or Rs 18,000 (whichever is less)",
+   "link": "https://www.buddy4study.com/page/the-tata-capital-pankh-scholarship-programme",
+   "description": "A small merit-cum-means fee scholarship for any UG course, open to students in any year.",
+   "howToApply": [
+    "Register on Buddy4Study",
+    "Start the Pankh application and upload documents",
+    "Submit before the deadline"
+   ],
+   "tips": "Attach the current year's IISc fee receipt; the award is tied to fees actually paid.",
+   "verified": false,
+   "source": "https://www.buddy4study.com/article/the-tata-capital-pankh-scholarship ; https://www.dtnext.in/news/tamilnadu/dt-next-campus-applications-open-for-tata-capital-pankh-scholarship-program-2026-27-programme-here-is-how-you-can-apply",
+   "stage": "during",
+   "basis": "merit-cum-means",
+   "incomeMaxLakh": 4,
+   "gender": "any",
+   "categories": null,
+   "states": null,
+   "amountPerYear": 15000,
+   "renewal": "Reapply in the next cycle",
+   "documents": [
+    "ID proof and photo",
+    "Income proof",
+    "Admission proof or bonafide certificate",
+    "Current-year fee receipt",
+    "Bank details",
+    "Previous marksheets",
+    "Caste or disability certificate (if any)"
+   ]
+  },
+  {
+   "id": "aditya-birla-capital-scholarship",
+   "name": "Aditya Birla Capital Scholarship Programme",
+   "org": "Aditya Birla Capital Foundation",
+   "type": "scholarship",
+   "region": "india",
+   "location": "Aditya Birla Capital (CSR)",
+   "fields": [
+    "all"
+   ],
+   "minYear": 1,
+   "maxYear": 4,
+   "eligibility": "Girls only. Enrolled at a recognised government school, college or institution. At least 60% in the most recent academic year. Family income up to Rs 6 lakh a year.",
+   "opens": "09-22",
+   "closes": "11-22",
+   "deadline2027": null,
+   "cycleNote": "Buddy4Study shows the 2026-27 window 22 Sep to 22 Nov 2026; earlier news said 30 Oct. It is closed now. IISc is a government-funded institute, but it is not clear whether it counts as 'government' for this scheme. Some aggregators say Rs 30,000 for 3-year and Rs 45,000 for 4-year degrees; Buddy4Study says only 'up to Rs 45,000'.",
+   "duration": "One year; reapply each year",
+   "funding": "Up to Rs 45,000 for one year (UG)",
+   "link": "https://www.buddy4study.com/page/aditya-birla-capital-scholarship",
+   "description": "A one-year grant for women students at government institutions, open in any year of UG.",
+   "howToApply": [
+    "Register on Buddy4Study",
+    "Fill the form and upload documents, including a photo of your home",
+    "Phone interview for shortlisted students"
+   ],
+   "tips": "Watch for the next cycle around September 2027.",
+   "verified": false,
+   "source": "https://www.buddy4study.com/article/aditya-birla-capital-scholarship ; https://www.dtnext.in/news/tamilnadu/dt-next-campus-applications-open-for-aditya-birla-capital-scholarship-programme-here-is-how-you-can-apply",
+   "stage": "during",
+   "basis": "women",
+   "incomeMaxLakh": 6,
+   "gender": "female",
+   "categories": null,
+   "states": null,
+   "amountPerYear": 45000,
+   "renewal": "Reapply each year",
+   "documents": [
+    "Photo",
+    "Previous marksheets",
+    "Government ID",
+    "Admission proof",
+    "Fee structure",
+    "Bank passbook",
+    "Income proof",
+    "Photo of home"
+   ]
+  },
+  {
+   "id": "sbif-asha-ug",
+   "name": "SBI Platinum Jubilee Asha Scholarship (Undergraduate)",
+   "org": "SBI Foundation",
+   "type": "scholarship",
+   "region": "india",
+   "location": "SBI Foundation (CSR)",
+   "fields": [
+    "all"
+   ],
+   "minYear": 1,
+   "maxYear": 4,
+   "eligibility": "Indian national in a UG course at an NIRF top-300 (Overall) or NAAC 'A'-or-above institution. At least 75% or 7.5 CGPA in the previous academic year (65% for SC/ST, 60% for PwBD). Family income up to Rs 6 lakh a year.",
+   "opens": "08-01",
+   "closes": "09-19",
+   "deadline2027": null,
+   "cycleNote": "The 2026-27 deadline was extended from 4 Sep to 19 Sep 2026 and is closed. Results were expected around Dec 2026. Buddy4Study notes the official portal says 7.5 CGPA while its own page says 7.0. The official site did not render.",
+   "duration": "Annual; continuation depends on yearly eligibility",
+   "funding": "Up to Rs 75,000 a year",
+   "link": "https://www.sbiashascholarship.co.in/",
+   "description": "A sizeable merit-cum-means scholarship for students at top-ranked institutes, which includes IISc. Apply in the next cycle (around Aug-Sep 2027) using your IISc CGPA.",
+   "howToApply": [
+    "Create an account on sbiashascholarship.co.in and choose the Undergraduate track",
+    "Upload marksheets, income and admission proof",
+    "Shortlisted applicants get a phone interview and document check"
+   ],
+   "tips": "An IISc CGPA of 7.5 or more is needed for general category in later years.",
+   "verified": false,
+   "source": "https://www.buddy4study.com/article/sbi-asha-scholarship ; https://www.businesstoday.in/education/story/sbi-foundation-launches-asha-scholarship-2026-27-check-eligibility-how-to-apply-553546-2026-09-07",
+   "stage": "during",
+   "basis": "merit-cum-means",
+   "incomeMaxLakh": 6,
+   "gender": "any",
+   "categories": null,
+   "states": null,
+   "amountPerYear": 75000,
+   "renewal": "Meet the eligibility each year",
+   "documents": [
+    "Previous and latest marksheets",
+    "Aadhaar or photo ID",
+    "Photo",
+    "Income certificate or Form 16 or salary slips",
+    "Admission proof",
+    "Fee receipt",
+    "Bank passbook (SBI preferred)",
+    "Caste or PwBD certificate (if any)"
+   ]
+  },
+  {
+   "id": "sitaram-jindal",
+   "name": "Sitaram Jindal Foundation Scholarship (Category C, Graduation)",
+   "org": "Sitaram Jindal Foundation, Bengaluru",
+   "type": "scholarship",
+   "region": "india",
+   "location": "Sitaram Jindal Foundation",
+   "fields": [
+    "all"
+   ],
+   "minYear": 1,
+   "maxYear": 4,
+   "eligibility": "UG degree students. Minimum marks are 55% for boys and 50% for girls; for Karnataka students, 65% for boys and 60% for girls. Family income up to Rs 4 lakh a year if salaried, Rs 2.5 lakh otherwise. Age under 30. You declare you have no other government or SC/ST/OBC scholarship or fee reimbursement.",
+   "opens": null,
+   "closes": null,
+   "deadline2027": null,
+   "cycleNote": "Applications are described as accepted year-round; Buddy4Study also lists 31 Oct 2026. You can apply only once during the course. The amounts are from Buddy4Study; the Foundation's own page only confirms that applications are online.",
+   "duration": "Annual, for the course",
+   "funding": "Rs 1,100 a month (boys) or Rs 1,400 a month (girls), plus Rs 1,200 a month for hostel students",
+   "link": "https://app.sitaramjindalfoundation.org/Login/SJFWebPage",
+   "description": "A small monthly scholarship from a Bengaluru-based foundation, open year-round.",
+   "howToApply": [
+    "Apply online on the Sitaram Jindal Foundation portal",
+    "Upload the annexures (fee details, hostel certificate signed by warden, no-other-scholarship declaration)",
+    "Submit your latest result attested by the institute"
+   ],
+   "tips": "Karnataka-board students need higher marks. Get the hostel annexure signed by the warden.",
+   "verified": false,
+   "source": "https://www.buddy4study.com/article/sitaram-jindal-scholarship ; http://www.sitaramjindalfoundation.org/scholarships-for-students-in-bangalore.php",
+   "stage": "during",
+   "basis": "need",
+   "incomeMaxLakh": 4,
+   "gender": "any",
+   "categories": null,
+   "states": null,
+   "amountPerYear": 27600,
+   "renewal": "Apply only once during the course; continuation depends on results",
+   "documents": [
+    "Latest exam result attested by the institute",
+    "Class X marksheet",
+    "Government income certificate or salary certificate",
+    "Annexure VII A (fees)",
+    "Annexure IV (hostel)",
+    "Annexure XI (no other scholarship)",
+    "Bank passbook copy"
+   ]
+  },
+  {
+   "id": "santoor-womens-scholarship",
+   "name": "Santoor Women's Scholarship Programme",
+   "org": "Wipro Consumer Care and Lighting with Wipro Cares",
+   "type": "scholarship",
+   "region": "india",
+   "location": "Wipro (CSR)",
+   "fields": [
+    "all"
+   ],
+   "minYear": 1,
+   "maxYear": 1,
+   "eligibility": "Girls only. Class X from a local government school and Class XII from a government school or junior college, passed in 2025-26. Enrolling in UG in 2026-27. For the 2026-27 intake, new applicants must be from Andhra Pradesh or Maharashtra. Earlier scholars from Telangana, Karnataka and Chhattisgarh continue.",
+   "opens": null,
+   "closes": "10-15",
+   "deadline2027": null,
+   "cycleNote": "The official site says the last date for 2026-27 was 15 Oct 2026 (closed). It lists only Andhra Pradesh and Maharashtra for new applicants; Karnataka is no longer open to new applicants. It is first-year only.",
+   "duration": "Until completion of the course",
+   "funding": "Rs 30,000 a year",
+   "link": "https://www.santoorscholarships.com/",
+   "description": "A scholarship for women from government schools in selected states. Science courses are encouraged.",
+   "howToApply": [
+    "Apply online through the Santoor site or Buddy4Study in the first year",
+    "Upload government-school proof for Class X and XII"
+   ],
+   "tips": "Only relevant if you studied in government schools in Andhra Pradesh or Maharashtra.",
+   "verified": true,
+   "source": "https://www.santoorscholarships.com/",
+   "stage": "during",
+   "basis": "women",
+   "incomeMaxLakh": null,
+   "gender": "female",
+   "categories": null,
+   "states": [
+    "Andhra Pradesh",
+    "Maharashtra"
+   ],
+   "amountPerYear": 30000,
+   "renewal": "Remain eligible each year",
+   "documents": [
+    "Class X and XII marksheets from government schools",
+    "Admission proof",
+    "Aadhaar",
+    "Bank details",
+    "Photo"
+   ]
+  },
+  {
+   "id": "loreal-fywis",
+   "name": "L'Oreal India For Young Women in Science Scholarship (Undergraduate)",
+   "org": "L'Oreal India (with Buddy4Study)",
+   "type": "scholarship",
+   "region": "india",
+   "location": "L'Oreal India (CSR)",
+   "fields": [
+    "all"
+   ],
+   "minYear": 1,
+   "maxYear": 3,
+   "eligibility": "Girls only. At least 85% in Class XII (science stream). Pursuing a science-related UG degree, not in the final year. Family income up to Rs 6 lakh a year.",
+   "opens": "09-17",
+   "closes": "10-31",
+   "deadline2027": null,
+   "cycleNote": "The latest cycle I found was 2025-26: opened 17 Sep 2025 and closed 31 Oct 2025 (pages also show 3 Nov and 21 Nov 2025). I found no 2026-27 call as of 2 Dec 2026. The amount changed from earlier years' Rs 2.5 lakh to a fixed Rs 62,500 for UG.",
+   "duration": "One-time award",
+   "funding": "Rs 62,500 (fixed, UG)",
+   "link": "https://www.buddy4study.com/page/loreal-india-for-young-women-in-science-scholarships",
+   "description": "A science-only award for women undergraduates with strong Class XII marks. It fits an IISc BS student in years 1-3.",
+   "howToApply": [
+    "Apply on Buddy4Study when the call opens",
+    "Upload marksheets, income proof and a statement of purpose",
+    "Shortlisted students may be interviewed"
+   ],
+   "tips": "Write a short, specific statement of purpose about your science interests; list any olympiad or science activities.",
+   "verified": false,
+   "source": "https://fywis.buddy4study.com ; https://www.buddy4study.com/article/loreal-india-for-young-women-in-science-scholarship",
+   "stage": "during",
+   "basis": "women",
+   "incomeMaxLakh": 6,
+   "gender": "female",
+   "categories": null,
+   "states": null,
+   "amountPerYear": 62500,
+   "renewal": "",
+   "documents": [
+    "ID and address proof",
+    "Parents' income proof",
+    "Class X and XII marksheets",
+    "Latest semester marksheet",
+    "Admission proof",
+    "Expense receipts",
+    "Statement of purpose",
+    "Photo"
+   ]
+  },
+  {
+   "id": "azim-premji-scholarship",
+   "name": "Azim Premji Scholarship",
+   "org": "Azim Premji Foundation",
+   "type": "scholarship",
+   "region": "india",
+   "location": "Azim Premji Foundation",
+   "fields": [
+    "all"
+   ],
+   "minYear": 1,
+   "maxYear": 1,
+   "eligibility": "Girls only. Passed Class X and XII as a regular student from a government school in an eligible state or UT. First year of a 2-5 year UG degree or diploma (2026-27) at any recognised college in India. Not merit-based; no minimum marks.",
+   "opens": "08-10",
+   "closes": "08-31",
+   "deadline2027": "2027-01-31",
+   "cycleNote": "Round 1 for the 2026 cohort ran 10-31 Aug 2026. A Round 2 window of 10-31 Jan 2027 is reported by a college notice and news sites. The official site returned 403, so check the dates there. Andhra Pradesh and Delhi were added this year (21 states and UTs).",
+   "duration": "Whole duration of the first UG degree",
+   "funding": "Rs 30,000 a year",
+   "link": "https://azimpremjifoundation.org/",
+   "description": "A need-based scholarship for women from government schools. A first-year IISc student who qualifies may still be able to apply in Round 2 in January 2027.",
+   "howToApply": [
+    "Register as a new applicant (Cohort 2026) on the Foundation's site with mobile OTP",
+    "Upload Aadhaar, marksheets, admission proof and bank details (PDF, PNG or JPG, 30-500 KB)",
+    "Watch for the Round 2 window, 10-31 Jan 2027"
+   ],
+   "tips": "Private or open schooling does not qualify; both Class X and XII must be from government schools.",
+   "verified": false,
+   "source": "https://www.pw.live/news/azim-premji-scholarship-2026-apply-online-today-eligibility-check ; https://news.careers360.com/azim-premji-scholarship-2026-registration-open-girls-azimpremjifoundation-org-deadline-august-31-eligibility-documents-award ; https://ukhrultimes.com/azim-premji-foundation-round-2-applications/",
+   "stage": "during",
+   "basis": "women",
+   "incomeMaxLakh": null,
+   "gender": "female",
+   "categories": null,
+   "states": [
+    "Andhra Pradesh",
+    "Arunachal Pradesh",
+    "Assam",
+    "Bihar",
+    "Chhattisgarh",
+    "Delhi",
+    "Jharkhand",
+    "Karnataka",
+    "Madhya Pradesh",
+    "Manipur",
+    "Meghalaya",
+    "Mizoram",
+    "Nagaland",
+    "Odisha",
+    "Puducherry",
+    "Rajasthan",
+    "Sikkim",
+    "Telangana",
+    "Tripura",
+    "Uttar Pradesh",
+    "Uttarakhand"
+   ],
+   "amountPerYear": 30000,
+   "renewal": "Annual renewal application (renewals for earlier cohorts open each September)",
+   "documents": [
+    "Passport photo",
+    "Aadhaar",
+    "Class X and XII marksheets",
+    "College admission proof",
+    "Bank details"
+   ]
   }
  ],
  "timeline": [
@@ -2336,5 +3379,18 @@ window.IISC_DATA_OPPS = {
     "Through the year: conference support for 5th-years (CGPA 7+); the Chamarahalli Nagappa and Kamala Iyer Fellowship is for 5th-year students."
    ]
   }
+ ],
+ "scholarshipRules": [
+  "INSPIRE-SHE (DST): you cannot hold INSPIRE-SHE together with a scholarship from any other source. To take INSPIRE-SHE you must surrender the other one and show a 'Scholarship Surrender Certificate'. If DST finds you were also drawing another scholarship, the INSPIRE offer is withdrawn and you must repay everything received from INSPIRE. Source: DST SHE FAQ, Q.26 (https://www.dst.gov.in/static/uploads/2025/12/a28b0d6854c920583e09a567c34d2773.pdf).",
+  "IISc's UG handbook (SIH 2026, Chapter 13) has no general 'only one scholarship' rule. The UG Office assigns one scholarship to each first-year student based on eligibility: KVPY, INSPIRE-SHE, the IISc Promotional Scheme (IIScP) or a private fellowship. Renewal needs no active F or X grade. INSPIRE-SHE also needs a previous-year GPA of at least 7; IIScP and private fellowships need a CGPA of at least 6, with a renewal request on SAP between 1 and 31 August each year. Tell the UG Office before you accept an outside scholarship. Source: https://www.iisc.ac.in/wp-content/uploads/2026/11/SIH-2026-UG-Programs-signed-Nov-2026.pdf (sections 13.1, 13.3, 13.4).",
+  "IISc (SIH 2026, section 13.3c): during an internship or project outside IISc, your IISc-paid scholarship is paid only if you declare you got no other payment for that period. If the internship pays you anything, no IISc scholarship is paid for that time. Source: SIH 2026 UG PDF, same as above.",
+  "IISc (SIH 2026, section 12.3): SC and ST students are exempt from tuition fees only. Other fees still apply. This matters for schemes that reimburse tuition, such as the Top Class schemes. Source: SIH 2026 UG PDF.",
+  "National Scholarship Portal, academic year 2026-27: you may apply for one merit-based scheme plus one or more welfare-based schemes, if you meet each scheme's eligibility. Source: https://scholarships.gov.in/student-announcements.",
+  "Central Sector Scheme (PM-USP CSSS): applicants must not be receiving any other scholarship or fee reimbursement. To take a different scheme you must withdraw your CSSS application. Source: CSSS FAQ, https://scholarships.gov.in/public/schemeGuidelines/FAQ_DOHE_CSSS.pdf.",
+  "Ishan Uday (UGC, North-East): you may hold only one scholarship at a time. If selected, you must give up any other scholarship or turn down Ishan Uday. Source: Ishan Uday guidelines on NSP.",
+  "Top Class ST (Ministry of Tribal Affairs): holders cannot claim any other Centre or State government scholarship for the same course. Students at notified institutes cannot apply for the ST post-matric scholarship. Source: MoTA guidelines 2021-22 to 2025-26.",
+  "Disability scholarships (DEPwD, post-matric and Top Class): you must not be receiving another scholarship or stipend. Source: https://depwd.gov.in/en/scholarship-post-matric/ and https://depwd.gov.in/en/scholarship-top-class/.",
+  "LIC Golden Jubilee: applicants who already have a scholarship from another trust or institution are not considered. Government (State or Central) scholarships are allowed alongside it. Source: LIC GJF Scheme 2026, condition 8(vi).",
+  "In practice: most corporate CSR scholarships (Reliance, Kotak, HDFC, Tata Capital, SBIF) do not ban other awards on their public pages. Government schemes and INSPIRE-SHE usually do. If you hold INSPIRE-SHE (Rs 80,000 a year), check its rule before accepting any extra scholarship."
  ]
 };

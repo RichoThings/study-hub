@@ -102,7 +102,16 @@
     if (!o) return `<a href="#/opps" class="small">← All opportunities</a><div class="card mt-2">${ui.empty("briefcase", "Not found", "This opportunity may have been removed.")}</div>`;
     const tr = S().opps.tracked[o.id];
     const check = (tr && tr.checklist) || {};
-    return `<a href="#/opps" class="small">← All opportunities</a>
+    const isSch = o.type === "scholarship" || o.type === "fellowship" || !!o.stage;
+    const back = isSch ? `<a href="#/scholarships" class="small">← Scholarships</a>` : `<a href="#/opps" class="small">← All opportunities</a>`;
+    const schFacts = [
+      o.incomeMaxLakh != null && o.incomeMaxLakh !== "" ? ["Family income limit", `₹${o.incomeMaxLakh} lakh a year`] : null,
+      o.gender === "female" ? ["Who", "Women students only"] : null,
+      o.categories && o.categories.length ? ["Categories", o.categories.join(", ")] : null,
+      o.states && o.states.length ? ["Home state", o.states.join(", ")] : null,
+      o.renewal ? ["Renewal", o.renewal] : null,
+    ].filter(Boolean);
+    return `${back}
       <div class="page-head mt-1"><div style="min-width:0"><h1>${esc(o.name)}</h1><p>${esc(o.org || "")}${o.location ? " · " + esc(o.location) : ""}</p>
         <div class="chips mt-1"><span class="badge info">${esc(TYPES[o.type] || o.type || "")}</span><span class="badge outline">${esc(REGIONS[o.region] || "")}</span>${eligBadge(o)}${(o.fields || []).map((f) => `<span class="badge">${esc(FIELDS[f] || f)}</span>`).join("")}</div></div>
         <div class="row">${o.link ? `<a class="btn primary" href="${esc(o.link)}" target="_blank" rel="noopener noreferrer">Official page ${ui.icon("external", 14)}</a>` : ""}${tr ? "" : `<button class="btn" data-act="track" data-id="${esc(o.id)}">${ui.icon("plus", 15)} Track</button>`}${o.custom ? `<button class="btn danger" data-act="delCustomOpp" data-id="${esc(o.id)}">${ui.icon("trash", 14)}</button>` : ""}</div></div>
@@ -120,6 +129,8 @@
             </div>
           </div>
           ${(o.howToApply || []).length ? `<div class="card"><div class="card-title mb-1">${ui.icon("check-square")} How to apply</div><ol class="small" style="margin:0;padding-left:20px">${o.howToApply.map((s) => `<li class="mb-1">${esc(s)}</li>`).join("")}</ol></div>` : ""}
+          ${schFacts.length ? `<div class="card"><div class="card-title mb-1">${ui.icon("star")} Scholarship rules</div><div class="grid cols-2 small">${schFacts.map(([k, v]) => `<div><div class="strong">${esc(k)}</div><div class="muted">${esc(v)}</div></div>`).join("")}</div></div>` : ""}
+          ${(o.documents || []).length ? `<div class="card"><div class="card-title mb-1">${ui.icon("file-text")} Documents usually needed</div><ul class="small" style="margin:0;padding-left:20px">${o.documents.map((d) => `<li>${esc(d)}</li>`).join("")}</ul></div>` : ""}
           ${o.tips ? `<div class="card tinted"><div class="card-title mb-1">${ui.icon("lightbulb")} Tips</div><p class="small mb-0">${esc(o.tips)}</p></div>` : ""}
           ${o.source ? `<p class="tiny muted">Source: ${ui.extLink(o.source, o.source.replace(/^https?:\/\//, "").slice(0, 70))} ${o.verified ? "· verified" : "· not fully verified — double-check"}</p>` : ""}
         </div>
@@ -356,6 +367,8 @@ Aim for one page (≈ 500–800 words) unless the programme says otherwise, and 
     { id: "toolkit", label: "Templates & guides", icon: "copy" },
     { id: "roadmap", label: "Year-by-year", icon: "map" },
   ];
+
+  App.oppsUI = { deadlineHTML, eligBadge, STAGES };
 
   App.pages.opps = {
     title: "Internships & opportunities",
