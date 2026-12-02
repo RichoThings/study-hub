@@ -7,7 +7,7 @@
   App.actions = App.actions || {};
   App.VERSION = "1.1.0";
   /* the public web address of the app (GitHub Pages), shown in Settings → Phone & tablet */
-  App.SITE_URL = "";
+  App.SITE_URL = "https://richothings.github.io/study-hub/";
 
   /* ======================= utilities ======================= */
   const pad = (n) => String(n).padStart(2, "0");
